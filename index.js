@@ -18,6 +18,7 @@ app.use(cors({
 const MONGODB_URI = process.env.MONGODB_URI || "mongodb+srv://fernando:123@cluster0.yiarky3.mongodb.net/registros?retryWrites=true&w=majority&appName=Cluster0";
 const PORT = process.env.PORT || 3000;
 
+
 mongoose.connect(MONGODB_URI)
   .then(() => console.log("Mongo Atlas conectado"))
   .catch(err => console.log("Error al conectar:", err));

@@ -87,8 +87,8 @@ router.post("/enviar-notificacion", async (req, res) => {
     const payload = JSON.stringify({
       title: titulo,
       body: mensaje,
-      icon: "/img/icons/icon-192x192.png",
-      badge: "/img/icons/icon-144x144.png"
+      icon: "/img/icons/icon1.png",
+      badge: "/img/icons/icon1.png"
     });
 
     const promesas = usuarios.map(async (usuario) => {
